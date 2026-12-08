@@ -396,4 +396,4 @@ def index():
 
 if __name__ == "__main__":
     print("\n Open http://localhost:5000 in your browser. Press Ctrl+C here to quit.\n")
-    app.run(host="127.0.0.1", port=5000, debug=False, threaded=True)
+    app.run(host="0.0.0.0", port=5000, debug=False, threaded=True)
